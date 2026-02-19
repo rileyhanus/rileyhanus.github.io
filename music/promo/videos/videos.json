@@ -8,20 +8,20 @@
     "title": "Full Band Crowd 1"
   },
   {
-    "src": "3_Small Group 1.mp4",
+    "src": "3_Solo Artist 4.mp4",
+    "title": "Solo Artist 4"
+  },
+  {
+    "src": "4_Small Group 1.mp4",
     "title": "Small Group 1"
   },
   {
-    "src": "4_Solo Artist 1.mp4",
-    "title": "Solo Artist 1"
+    "src": "5_Solo Artist 5.mp4",
+    "title": "Solo Artist 5"
   },
   {
-    "src": "5_Full Band 2.mp4",
+    "src": "6_Full Band 2.mp4",
     "title": "Full Band 2"
-  },
-  {
-    "src": "6_Solo Artist 3.mp4",
-    "title": "Solo Artist 3"
   },
   {
     "src": "7_Solo Artist 2.mp4",
@@ -30,5 +30,21 @@
   {
     "src": "8_Full Band 3.mp4",
     "title": "Full Band 3"
+  },
+  {
+    "src": "9_Solo Artist 1.mp4",
+    "title": "Solo Artist 1"
+  },
+  {
+    "src": "10_Solo Artist 3.mp4",
+    "title": "Solo Artist 3"
+  },
+  {
+    "src": "11_Solo Artist 6.mp4",
+    "title": "Solo Artist 6"
+  },
+  {
+    "src": "12_Solo Artist 7.mp4",
+    "title": "Solo Artist 7"
   }
 ]
