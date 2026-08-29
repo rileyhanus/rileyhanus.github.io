@@ -249,5 +249,41 @@
                 }
             })();
         </script>
+        <script>
+            document.addEventListener('click', function(e) {
+                var link = e.target.closest('a[data-venmo]');
+                if (!link) return;
+                e.preventDefault();
+
+                var username = 'Riley-Hanus';
+                var note = link.getAttribute('data-venmo-note') || '';
+                var appUrl = 'venmo://paycharge?txn=pay&recipients=' + encodeURIComponent(username);
+                var webUrl = 'https://venmo.com/' + username + '?txn=pay';
+                if (note) {
+                    appUrl += '&note=' + encodeURIComponent(note);
+                    webUrl += '&note=' + encodeURIComponent(note);
+                }
+
+                var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+                if (!isMobile) {
+                    window.location.href = webUrl;
+                    return;
+                }
+
+                var openedApp = false;
+                function markOpened() { openedApp = true; }
+                document.addEventListener('visibilitychange', function() {
+                    if (document.hidden) markOpened();
+                });
+                window.addEventListener('pagehide', markOpened);
+
+                window.location.href = appUrl;
+                setTimeout(function() {
+                    if (!openedApp && !document.hidden) {
+                        window.location.href = webUrl;
+                    }
+                }, 1500);
+            });
+        </script>
     </body>
 </html>
