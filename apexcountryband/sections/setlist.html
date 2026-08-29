@@ -2,15 +2,15 @@
 <section class="portfolio_details_area p_20" id="Setlist">
     <div class="container">
         <h3>Setlist</h3>
+        <div class="hero-actions" style="margin-bottom: 16px;">
+            <a href="https://venmo.com/Riley-Hanus" class="submit_btn" target="_blank" rel="noopener noreferrer">Request A Song Via Venmo</a>
+        </div>
         <p>Here is an incomplete list of cover songs I know. This list is continuously updated as I learn new songs and work with different groups. Feel free to request new songs!</p>
         <hr>
         <div class="portfolio_details_inner">
             <div class="row">
                 <div class="col-md-12">
                     <div class="portfolio_right_text">
-                        <div class="text-right mb-2">
-                            <small id="song-count" style="font-size: 0.85em; color: #888; font-style: italic;">Total: <span id="count-number">-</span> songs</small>
-                        </div>
                         <div id="setlist-scroll-container" style="border: 2px solid #ddd; border-radius: 8px; padding: 20px; background-color: #f9f9f9; max-height: 600px; overflow-y: auto; overflow-x: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
                             <style>
                                 #setlist-scroll-container .setlist-column li {
@@ -128,12 +128,6 @@
                         }
                         setlistContainer.appendChild(li);
                     });
-                    
-                    // Update count
-                    const countElement = document.getElementById('count-number');
-                    if (countElement) {
-                        countElement.textContent = songs.length;
-                    }
                 } catch (error) {
                     console.error('Error loading setlist:', error);
                     const setlistContainer = document.getElementById('setlist-items');

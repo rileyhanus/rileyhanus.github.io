@@ -42,11 +42,14 @@
           @media (max-width: 991px) {
             .home_banner_area .banner_inner { padding-top: 32px; padding-bottom: 32px; }
           }
-          #Videos, #Videos *, #Setlist, #Setlist *, #Booking, #Booking * { color: #000 !important; }
+          #Videos, #Videos *, #Setlist, #Setlist *, #Booking, #Booking *, #EmailList, #EmailList * { color: #000 !important; }
           #setlist-scroll-container, #setlist-scroll-container * { color: #000 !important; }
-          #Booking input, #Booking select, #Booking textarea { background: #fff; border-color: rgba(0,0,0,0.25); color: #000; }
+          #Booking input, #Booking select, #Booking textarea,
+          #EmailList input { background: #fff; border-color: rgba(0,0,0,0.25); color: #000; }
           .submit_btn { background-image: linear-gradient(to right, #ffffff 0%, #bcbcbc 48%, #ffffff 100%) !important; color: #111 !important; border: 1px solid #9a9a9a; }
           .submit_btn:hover { color: #111 !important; }
+          .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+          .hero-actions .submit_btn { padding: 0 22px; text-decoration: none; display: inline-block; }
         </style>
         <!-- Google tag (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-SK1MWKSVEB"></script>
@@ -79,6 +82,7 @@
                                 <li class="nav-item"><a class="nav-link" href="#Videos">Videos</a></li>
                                 <li class="nav-item"><a class="nav-link" href="#Setlist">Setlist</a></li>
                                 <li class="nav-item"><a class="nav-link" href="#Booking">Booking</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#EmailList">Email List</a></li>
                                 <!-- <li class="nav-item"><a class="nav-link" href="#Contact">The Studio</a></li> -->
                             </ul>
                         </div>
@@ -99,6 +103,7 @@
                 'sections/videos.html',
                 'sections/setlist.html',
                 'sections/booking.html',
+                'sections/email-list.html',
             ];
 
             // Function to execute scripts within loaded HTML
