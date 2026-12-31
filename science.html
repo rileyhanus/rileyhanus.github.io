@@ -48,6 +48,7 @@
 							<ul class="nav navbar-nav menu_nav ml-auto">
 								<li class="nav-item active"><a class="nav-link" href="#About">About</a></li> 
                                 <!--<li class="nav-item"><a class="nav-link" href="#Big-Picture">The Big Picture</a></li> -->
+								<li class="nav-item"><a class="nav-link" href="#MatProps">MatProps</a></li>
 								<li class="nav-item"><a class="nav-link" href="#Papers">Papers</a></li>
 								<li class="nav-item"><a class="nav-link" href="#Teaching">Teaching</a></li>
 								<li class="nav-item"><a class="nav-link" href="#News">News</a></li>
@@ -118,6 +119,34 @@
             
         </section>
         ================End Big Picture =================-->
+
+        <!--================MatProps =================-->
+        <section class="portfolio_details_area p_20" id="MatProps">
+            <div class="container">
+                <h3> MatProps </h3>
+                <hr>
+            </div>
+
+            <div class="container">
+                <div class="portfolio_details_inner">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="portfolio_right_text" style="padding-left: 0;">
+                                <a href="https://matprops.com" target="_blank" rel="noopener">
+                                <h5>MatProps.com: defect-aware material properties for simulation</h5>
+                                </a>
+                                <p>I built and operate MatProps, a platform for running and distributing material property models. Engineers can run models in the web app, call them from simulation software through an API, or use them in a chat by connecting Claude. Researchers can also package and publish their own models on the platform, making their code available to industry.</p>
+                                <hr>
+                                <h5>Material PINNs</h5>
+                                <p>Material PINNs are world models that predict the properties of real materials. The properties of a real material depend on its defects, so the pristine-crystal value found in a database is often the wrong input for a simulation. A Material PINN is a physics-informed neural network that predicts the properties of the material you actually have. It is pre-trained on data simulated from transport physics, then post-trained on real world measurements. If a team needs a PINN tuned to thier specific process one can be post-trained on thier confidential data. The current models predict the thermal conductivity of silicon and gallium nitride (GaN) from temperature, layer thickness, and doping, along with grain size for silicon and dislocation density for GaN. Read more in the <a href="https://matprops.com/papers/material-pinns" target="_blank" rel="noopener">Material PINNs white paper</a>.</p>
+                                <a href="https://matprops.com" target="_blank" rel="noopener" class="primary-btn submit_btn" style="margin-top: 20px;">Visit MatProps</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--================End MatProps =================-->
 
         <!--================Papers =================-->
         <section class="portfolio_details_area p_20" id="Papers">
