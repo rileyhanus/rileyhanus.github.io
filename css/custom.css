@@ -194,6 +194,16 @@ h3{
       .science_banner_area .banner_inner .banner_content .banner_map_img {
         text-align: right; }
 
+/* Keep the bio clear of the fixed header and the waveform when it sits beside the photo */
+@media (min-width:992px) {
+	.science_banner_area .banner_inner {
+		padding-bottom: 70px;
+	}
+	.science_banner_area .banner_inner .banner_content {
+		padding-top: 80px;
+	}
+}
+
 /* Booking Form Styles */
 #bookingForm label {
     color: var(--text-color);
