@@ -120,10 +120,11 @@
                     // Generate list items
                     songs.forEach(song => {
                         const li = document.createElement('li');
+                        const name = document.createElement('strong');
+                        name.textContent = song.songName;
+                        li.appendChild(name);
                         if (song.artist) {
-                            li.innerHTML = '<strong>' + song.songName + '</strong> - ' + song.artist;
-                        } else {
-                            li.innerHTML = '<strong>' + song.songName + '</strong>';
+                            li.appendChild(document.createTextNode(' - ' + song.artist));
                         }
                         setlistContainer.appendChild(li);
                     });
